@@ -22,20 +22,7 @@ Currently, I’m focused on enhancing my skills in **MERN Stack** and **Cloud De
 
 ---
 
-### 🌟 Featured Projects  
-
-#### 🧾 **EduArchive**
-📘 Platform for accessing and managing college exam papers.  
-🔹 Stack: MERN + Tailwind | Authentication | File Upload | Search  
-🔗 [Live Demo](#) | [Repository](#)
-
-#### 💬 **Alumni Connect**
-🎓 A community web app connecting students and alumni for mentorship and opportunities.  
-🔹 Stack: React | Node | MongoDB | Express  
-
-#### 👩‍💻 **Smart Attendance System**
-🖼️ Automated attendance system using face recognition.  
-🔹 Stack: Python | OpenCV | Flask  
+### 🌟 Featured Projects    
 
 #### 🎨 **Portfolio Website**
 A personal portfolio to showcase my projects, achievements, and journey.  
