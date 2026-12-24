@@ -1,64 +1,36 @@
-<h1 align="center">👋 Hi, I'm Akanksha Mishra</h1>
-<h3 align="center">💻 Full-Stack Developer | Tech Enthusiast | Lifelong Learner</h3>
+# Hi, I'm Akanksha Mishra
 
----
+**Aspiring Business Analyst & Product Manager** | MCA student at Amity University Mumbai
 
-### 🚀 About Me  
-I’m a passionate **Full-Stack Developer** with a strong interest in building responsive and user-friendly web applications.  
-I enjoy exploring new technologies, solving coding challenges, and improving my problem-solving skills every day.  
-Currently, I’m focused on enhancing my skills in **MERN Stack** and **Cloud Deployment**.  
+Open to internships and entry-level opportunities in **Business Analysis, Product Management, IT Project Management, Data Analysis and IT Consulting** - Mumbai (on-site/hybrid) and Remote.
 
-💡 **Key Interests:** Web Development, UI/UX, API Design, and Cloud Technologies  
-🎯 **Goal:** To become a versatile software engineer capable of delivering clean, scalable, and impactful solutions.  
-📫 Reach me at **akshu260604@gmail.com**
+## What I bring
 
----
+- WordPress Developer Intern at the National Council for Technology (NCT), Oct 2024 - Dec 2025
+- Led a team of 3 interns to redesign the company blog, increasing user engagement by 50%
+- Client website work across SEO optimisation, UI/UX improvements and custom WordPress development
+- Winner of 1st Position at the BharatCares IBM SkillsBuild Pitch Night
 
-### 🛠️ Tech Stack & Tools  
-**Frontend:** React.js | Tailwind CSS | HTML5 | CSS3 | JavaScript (ES6+)  
-**Backend:** Node.js | Express.js  
-**Database:** MongoDB | MySQL  
-**Tools & Platforms:** Git | GitHub | Postman | VS Code | Vercel | Netlify  
+## Core skills
 
----
+Business Analysis | Product Management | Project Coordination | Data Analysis | IT Consulting | SQL | SQL Server | MySQL | ASP.NET | C# | WordPress | Elementor | PHP | JavaScript | HTML/CSS | SEO | UI/UX
 
-### 🌟 Featured Projects    
+## Featured projects
 
-#### 🎨 **Portfolio Website**
-A personal portfolio to showcase my projects, achievements, and journey.  
-🔹 Stack: React | Tailwind CSS  
+- **Online Job Portal** - Full-featured job portal with job posting, application tracking, employer dashboard and admin modules, built with ASP.NET, C# and SQL Server, with SQL-trigger job alerts.
+- **Smart-Aid** - Platform connecting users with welfare schemes, nearby assistance centers and job opportunities.
+- **CivicMind-AI** - AI project focused on civic problem-solving.
+- **FinGuard** - Finance-focused product project.
+- **Movie Recommendation System** - Recommendation system built in Jupyter Notebook.
+- **Personal Portfolio** - Responsive portfolio website showcasing projects, skills and experience.
 
----
+## Education
 
-### 🏆 Achievements  
-- 🎓 Bachelor of Science (Computer Science), Viva College (Mumbai University)  
-- 💻 Built multiple full-stack web projects  
-- 🌟 Actively exploring open-source and contributing to coding communities  
+- Master of Computer Applications (MCA), Amity University Mumbai (2025-2027, pursuing)
+- Bachelor of Science in Information Technology, Mumbai University (2022-2025)
 
----
+## Connect with me
 
-### 📊 GitHub Stats  
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AkankshaMishra&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=AkankshaMishra&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=AkankshaMishra&theme=react-dark&hide_border=true&area=true" />
-</p>
-
----
-
-### 🌐 Connect With Me  
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/akankshamishra26" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Akanksha%20Mishra-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://github.com/akshu-mishra07" target="blank"><img src="https://img.shields.io/badge/GitHub-AkankshaMishra-181717?style=for-the-badge&logo=github" /></a>
-</p>
-
----
-
-<p align="center">
-  ⭐ “Keep learning, keep building, and stay curious.” ⭐
-</p>
+- LinkedIn: https://www.linkedin.com/in/akankshamishra26/
+- Portfolio: https://dev-akshu.netlify.app/
+- Email: akshu260604@gmail.com
